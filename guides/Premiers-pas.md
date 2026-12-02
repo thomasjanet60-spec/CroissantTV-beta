@@ -89,7 +89,9 @@ Ensuite, un compte gratuit donne 7 jours de plus, une fois ton adresse e-mail co
    carte bancaire. « Commencer ».
 3. **« Qui regarde ? »** : ton profil. Tu pourras en créer d'autres, un par membre de la famille.
 4. **« Ajoute ta source IPTV »** : choisis le type de ton abonnement (Xtream, Stalker / Ministra, M3U) et
-   remplis ses informations. Pas d'abonnement ? « Démo ».
+   remplis ses informations. Pas d'abonnement ? « Démo ». La carte **« Mon fournisseur »** affiche un code
+   à transmettre à ton fournisseur, pour qu'il envoie ta source sans que tu tapes rien. Ce service n'est pas
+   encore ouvert pendant la bêta : choisis plutôt le type de ton abonnement.
 5. **« Régler CroissantTV en une minute ? »** : « Commencer », ou « Plus tard ». Une question par écran, en
    quatre chapitres : **Compte**, **Affichage**, **Langue et lecture** et **Au quotidien** (taille du texte,
    sombre ou clair, langue, sous-titres, noms des chaînes et des films, qualité, épisodes, écran de

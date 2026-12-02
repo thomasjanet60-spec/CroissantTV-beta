@@ -128,7 +128,7 @@ encore dans leur magasin. Il ne modifie pas le système de la TV et se coupe à 
 
 - **Sans compte, rien ne quitte ton appareil** : tes sources, favoris, historique et réglages restent dans l'application.
 - **Avec un compte** (facultatif) : ton adresse e-mail, tes profils et, si tu actives la synchronisation, tes favoris, ton historique et tes reprises de lecture, pour les retrouver sur tes autres appareils. Tu peux demander leur suppression à support@croissanttv.fr.
-- **Tes identifiants d'abonnement** restent sur ton appareil. Seule exception, à ta demande : « Envoyer mes sources complètes » vers un autre de tes appareils. Ils voyagent alors **chiffrés sur ton appareil**, avec un code valable 5 minutes.
+- **Tes mots de passe d'abonnement** restent sur ton appareil. Avec un compte et le Premium, le nom de tes sources, l'adresse du serveur et l'identifiant suivent ton compte, jamais le mot de passe. Seule exception, à ta demande : « Envoyer les sources sur mes autres appareils ». Tout voyage alors **chiffré sur ton appareil**, mots de passe compris, avec un code valable 15 minutes.
 - Pas de publicité, pas de traqueur, rien n'est vendu ni partagé.
 
 ---
@@ -195,7 +195,7 @@ Tu pourras ajouter d'autres abonnements plus tard depuis les **Paramètres**.
 ### Taper une adresse à la télécommande, c'est long : une astuce ?
 
 - **Ton téléphone comme clavier :** les applications **Google TV** (Android TV et Google TV) et **Amazon Fire TV** transforment ton téléphone en télécommande avec un vrai clavier. Pour LG et Samsung, les applications **LG ThinQ** et **SmartThings** servent aussi de télécommande ; selon les modèles, elles permettent de taper du texte.
-- **Depuis un autre appareil déjà configuré :** si CroissantTV marche déjà sur ton téléphone ou une autre TV, « **Envoyer mes sources complètes** » (dans les Paramètres, après avoir mis **Réglages avancés : Affichés**, l'interrupteur en bas de la liste) affiche un code à saisir sur le nouvel appareil, qui reçoit tout, identifiants compris. Il faut un compte CroissantTV sur les deux appareils et le Premium (l'essai compte).
+- **Depuis un autre appareil déjà configuré :** si CroissantTV marche déjà sur ton téléphone ou une autre TV, « **Envoyer les sources sur mes autres appareils** » (dans **Paramètres › Sources & données**) affiche un code de 12 caractères, valable 15 minutes. Sur le nouvel appareil, « **Récupérer les sources** » et ce code remplissent tout : nom, adresse, identifiant, mot de passe, DNS et proxy. Le même code sert pour autant d'appareils que tu veux pendant ces 15 minutes. Il faut un compte CroissantTV sur les appareils et le Premium (l'essai compte).
 
 ### À quoi sert la carte « Mon fournisseur » ?
 

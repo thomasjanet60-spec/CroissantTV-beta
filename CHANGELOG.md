@@ -3,6 +3,43 @@
 Ce qui change d'une version à l'autre de la bêta, la plus récente en premier. Les fichiers à
 télécharger sont sur la [page de la dernière version](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest).
 
+## 1.0.126 — 6 décembre 2026
+
+Pour LG, Samsung, Android, Android TV et Windows.
+
+**Contacter le support**
+- « **Contacter le support** » passe par ton compte CroissantTV (conseillé) ou par e-mail. La réponse
+  s'affiche sur le téléviseur, et **Répondre** ouvre la conversation sur ton téléphone par un QR code.
+- Sur TV, un troisième chemin : « **Écrire ma demande ici** », au clavier ou à la voix.
+
+**Lecture**
+- Piste audio préférée : « **Français** » prend la VFI, puis la VFF, puis la VFQ ; « **Français
+  québécois** » prend la VFQ d'abord.
+- Le générique est reconnu aussi quand il vient après une première scène.
+- Un film ou un épisode est compté **vu** un peu avant la toute fin, sans attendre le dernier plan.
+- L'ouverture d'un film est plus sûre : le choix des pistes attend que la lecture ait commencé.
+
+**Replay sur TV LG**
+- Les émissions en replay se lisent sans coupure entre deux morceaux de l'enregistrement, et une
+  lecture interrompue reprend à l'image où elle s'était arrêtée, à confirmer chez toi.
+
+**Guide TV**
+- La taille « Petit » est retirée : le guide s'affiche en « Moyen » par défaut.
+- ▲ et ▼ ne renvoient plus au milieu de la nuit.
+
+**Sources**
+- Avec Premium, le nom, l'adresse et l'identifiant de tes sources suivent ton compte CroissantTV ;
+  le mot de passe, jamais.
+- Paramètres : « **Envoyer les sources sur mes autres appareils** » et « **Récupérer les sources** »
+  les transfèrent par un code de 12 caractères, mot de passe compris.
+
+Sur téléphone et tablette, la plupart de ces nouveautés arriveront dans une prochaine version.
+
+**Windows** : les connexions aux services de l'application sont toujours vérifiées.
+
+**Mac et Apple TV** : pas de nouvelle version cette fois. Les fichiers proposés restent ceux de la
+1.0.99.
+
 ## 1.0.118 — 27 novembre 2026
 
 Pour LG, Samsung, Android, Android TV et Windows.

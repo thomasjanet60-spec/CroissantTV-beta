@@ -3,6 +3,57 @@
 Ce qui change d'une version à l'autre de la bêta, la plus récente en premier. Les fichiers à
 télécharger sont sur la [page de la dernière version](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest).
 
+## 1.0.129 — 10 décembre 2026
+
+Pour LG, Samsung, Android, Android TV et Windows.
+
+**Nouveau look**
+- L'application est plus épurée : un seul thème de base, **Framboise Nuit**, des contours plus
+  discrets et une sélection en anneau autour du profil et de l'Aide.
+- **Couleurs personnalisées** : deux thèmes, « Personnalisé nuit » et « Personnalisé jour », dont tu
+  choisis la teinte et la luminosité sur une roue, avec ta propre couleur de sélection.
+- Les sports ont des pictogrammes en couleur.
+
+**Paramètres**
+- Rangés en cartes, avec une phrase qui dit à quoi sert chaque rubrique ; les longues sections se
+  replient. Ils réagissent plus vite, surtout sur TV.
+- Plus de valeur écrite sur les lignes : elle s'affiche dans l'aide de la ligne choisie. Les
+  réglages de taille n'ont plus que « Normale » et « Grande ».
+- « Piste audio préférée » et « Sous-titres préférés » sont maintenant dans **Lecteur › Audio &
+  sous-titres**, car ils valent aussi pour les chaînes.
+- « Chaînes et guide TV » s'appelle « TV en direct ».
+
+**Lecteur**
+- Les commandes ont été refaites : titre en haut, chaîne en bas à gauche, couleurs de ton thème.
+  Commandes cachées, **OK met en pause**.
+- Bouton **ÉPISODES** pour choisir une saison et un épisode sans quitter la lecture.
+- Sur Windows et Android TV, avec Premium : « **Voix plus claires** », « **Basses et explosions
+  atténuées** » et une normalisation du volume « Moyen », dans ⚙ Réglages › Audio.
+- « Garder l'horloge à l'écran » laisse l'heure affichée quand les commandes se masquent.
+
+**Films et séries**
+- La fiche d'un film montre les pistes audio de la version affichée, et le débit des versions 4K.
+- Dans les grilles, « Tri » et « Année » sont réunis dans un bouton « **Filtre** ».
+- Les titres perdent leurs étiquettes de pays, de langue et de format (« |FR| », « (MULTI) »,
+  « (BLURAY) », « (HEVC) »…). Paramètres : « **Étiquettes retirées** » te laisse choisir, en
+  cases, celles à retirer.
+- Jaquettes : « Originales » par défaut ; « Légères » les allège pour un défilement plus fluide.
+
+**Guide TV**
+- Plus épuré, et il s'ouvre sur l'heure actuelle quand tu reviens sur l'onglet TV.
+
+**Contrôle parental** (Premium)
+- « **Temps d'écran** » : une durée par jour pour un profil enfant, comptée sur tous les appareils
+  du compte.
+
+**Android TV**
+- Les chaînes dont le son arrivait mal horodaté (Canal+ UHD, par exemple) démarrent.
+
+Sur téléphone et tablette, la plupart de ces nouveautés arriveront dans une prochaine version.
+
+**Mac et Apple TV** : pas de nouvelle version cette fois. Les fichiers proposés restent ceux de la
+1.0.99.
+
 ## 1.0.126 — 6 décembre 2026
 
 Pour LG, Samsung, Android, Android TV et Windows.

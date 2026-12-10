@@ -3,6 +3,29 @@
 Ce qui change d'une version à l'autre de la bêta, la plus récente en premier. Les fichiers à
 télécharger sont sur la [page de la dernière version](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest).
 
+## 1.0.130 — 11 décembre 2026
+
+Pour LG, Samsung, Android, Android TV et Windows.
+
+**Thèmes**
+- Huit thèmes au choix dans **Apparence & accessibilité** : Framboise (par défaut), quatre nuances
+  chaudes de Framboise — **Clafoutis**, **Pain d'épices**, **Tarte abricot**, **Miel doré** — et
+  **Cacao Royal**, **Bleu Four**, **Forêt de Minuit**. Chaque thème s'affiche avec un aperçu de ses
+  couleurs, et le logo prend la couleur du thème.
+- Dans les thèmes personnalisés, la couleur de sélection se choisit sur la roue, comme la teinte.
+
+**Paramètres**
+- « Jaquettes » (nom sur l'affiche, qualité des images) passe dans **Apparence & accessibilité**.
+- « Au démarrage » et les catégories de départ sont réunis dans **Application › Démarrage**.
+- La fenêtre des Paramètres laisse deviner l'image derrière elle, comme les menus du lecteur.
+
+**Lecteur**
+- Les commandes du lecteur sont en grande taille.
+- Le nom de la source n'est plus affiché à côté de l'heure.
+
+**Ouverture**
+- L'animation de lancement a un nouveau fond, orange très sombre et sobre.
+
 ## 1.0.129 — 10 décembre 2026
 
 Pour LG, Samsung, Android, Android TV et Windows.

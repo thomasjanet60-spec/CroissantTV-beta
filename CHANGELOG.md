@@ -3,6 +3,63 @@
 Ce qui change d'une version à l'autre de la bêta, la plus récente en premier. Les fichiers à
 télécharger sont sur la [page de la dernière version](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest).
 
+## 1.0.133 — 19 décembre 2026
+
+Pour LG, Samsung, Android, Android TV et Windows.
+
+**Sport**
+- La page Sport est plus longue et plus riche : carte du direct refaite, classement, derniers
+  résultats et **fiche d'un match**.
+- **37 sports** consultables, chacun avec son pictogramme ; « Cette semaine » ne montre plus les
+  sports sans rencontre.
+- **Mes équipes** : tu choisis tes équipes (12 au plus) et elles passent en premier.
+- Les onglets se rangent selon ton usage, et les noms de compétition et de match tiennent sur
+  deux lignes.
+- Les **résumés vidéo** s'ouvrent dans l'application YouTube, ou directement dans CroissantTV sur
+  Samsung.
+
+**Accueil, séries et Tendances**
+- Un bloc en tête d'Accueil reprend la lecture, et il n'y a plus qu'une seule rangée « Reprendre ».
+- Séries : une bande **Par plateforme**.
+- Tendances : 40 affiches par rangée ; la liaison à **Trakt** envoie seulement ce qui manque, lit
+  tous les titres vus du compte et reconnaît les séries terminées.
+- Les coches « vu » se comparent saison par saison.
+
+**Lecteur**
+- **Android TV** : un film en Dolby Vision profil 5 ne se lit plus sans image.
+- **Android** (lecteur natif) : les sous-titres intégrés ne suivent plus d'un titre à l'autre.
+- Quand le fournisseur sert déjà ailleurs, la lecture dit pourquoi elle s'arrête au lieu de
+  rouvrir en boucle.
+- Rejouer une émission : un changement de codec de la piste son ne casse plus le flux.
+- La pastille 4K est gardée dans la liste des versions, et la 4K se lance depuis ce volet.
+
+**Contrôle parental**
+- Une catégorie verrouillée ne se lit plus sans le code ; un code ne vaut que tant que sa chaîne
+  reste à l'écran, et fermer le lecteur le redemande.
+- Quand le contrôle parental est actif, l'âge d'un film est redemandé après un échec de la base
+  qui le fournit.
+
+**Compte et Premium**
+- La fenêtre **Premium** est redessinée : six fonctions phares, trois familles, le prix.
+- Un compte gratuit voit le verrou d'abonnement suivre la source qui lui reste.
+- La synchronisation entre appareils est plus robuste : un profil supprimé ailleurs, un numéro de
+  profil pris des deux côtés ou une horloge de TV fausse n'effacent plus rien.
+
+**Apparence et ouverture**
+- Avatars de profil redessinés, cadres ronds au fond « feuilletage ».
+- Le thème par défaut est **Croissant de lune** ; un thème choisi sur une version plus récente est
+  conservé.
+- À l'ouverture, une touche passe l'animation dès son début.
+
+**Divers**
+- Le guide TV reste stable pendant son chargement et sur une case longue ; un guide coupé ne passe
+  plus pour complet.
+- Un nom de titre est mieux nettoyé (autres pays, autres langues) ; un remake coréen garde
+  « (Korean) » et sa propre fiche.
+- Quand le stockage de l'appareil est plein, un réglage enregistré n'est plus perdu.
+- Sur LG : la piste cochée est celle qui joue, y compris pour un fichier TrueHD ; sous-titres ASS
+  mémorisés par série.
+
 ## 1.0.130 — 11 décembre 2026
 
 Pour LG, Samsung, Android, Android TV et Windows.

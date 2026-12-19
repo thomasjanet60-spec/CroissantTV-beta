@@ -122,7 +122,7 @@ quelqu'un d'autre.
 
 Non. C'est un réglage **officiel**, prévu par LG et par Samsung pour installer des applications qui ne sont pas
 encore dans leur magasin. Il ne modifie pas le système de la TV et se coupe à tout moment. Il permet simplement
-à un ordinateur de **ton réseau** d'envoyer une application à la TV.
+à un ordinateur ou un téléphone de **ton réseau** d'envoyer une application à la TV.
 
 ### Que devient mon abonnement, que sait CroissantTV de moi ?
 
@@ -137,14 +137,13 @@ encore dans leur magasin. Il ne modifie pas le système de la TV et se coupe à 
 
 ### Je n'ai pas d'ordinateur : puis-je installer sur ma TV LG ou Samsung ?
 
-Les guides LG et Samsung utilisent un ordinateur, la méthode la plus éprouvée. Il existe aussi des versions
-**pour téléphone Android** des deux logiciels utilisés : **webOS Dev Manager** pour LG
-([page des versions](https://github.com/webosbrew/dev-manager-desktop/releases/latest), fichier `.apk`) et
-**Apps2Samsung** pour Samsung ([apps2samsung.com](https://apps2samsung.com)). Le principe reste le même,
-mais ces versions sont plus récentes et nous ne les avons pas encore essayées : si tu tentes l'aventure,
-raconte-nous !
+Oui, avec un **smartphone Android** : il y a un guide pour chaque marque,
+[LG avec un smartphone](guides/LG-smartphone.md) et [Samsung avec un smartphone](guides/Samsung-smartphone.md).
+Il y a aussi un guide pour chaque marque **avec un Mac** ([LG](guides/LG-Mac.md), [Samsung](guides/Samsung-Mac.md)).
 
-Le plus simple reste d'emprunter un ordinateur une vingtaine de minutes : il ne resservira qu'aux mises à jour.
+Ces guides sont tout neufs et les versions pour téléphone des deux logiciels utilisés sont plus récentes que
+celles pour ordinateur : si tu les suis, raconte-nous comment ça s'est passé ! Pas d'iPhone pour l'instant :
+ces logiciels n'existent pas pour lui.
 
 ### Comment connaître l'âge ou le système de ma TV ?
 

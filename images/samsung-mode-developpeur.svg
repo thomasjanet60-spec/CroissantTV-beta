@@ -37,7 +37,7 @@
   <g font-size="16" fill="#21130c">
     <text x="40" y="416">Sur l'écran <tspan font-weight="700">Applications</tspan>, tape <tspan font-weight="700">1 2 3 4 5</tspan> à la télécommande : cette fenêtre s'ouvre.</text>
     <text x="40" y="446"><tspan font-weight="700">1</tspan>  Mode développeur : Activé (On)</text>
-    <text x="40" y="474"><tspan font-weight="700">2</tspan>  L'adresse IP de ton ordinateur, affichée par Apps2Samsung (Host PC IP)</text>
+    <text x="40" y="474"><tspan font-weight="700">2</tspan>  L'adresse affichée par Apps2Samsung (Host PC IP)</text>
     <text x="40" y="502"><tspan font-weight="700">3</tspan>  OK, puis redémarre complètement la TV</text>
     <text x="560" y="502" fill="#6b5a50" font-size="13">Schéma simplifié : libellés selon les modèles.</text>
   </g>

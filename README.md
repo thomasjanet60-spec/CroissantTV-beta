@@ -20,17 +20,17 @@ chaque membre de la famille.
 
 | Ton appareil | Ce que tu télécharges | Le guide pas à pas |
 |---|---|---|
-| **TV LG**, 2020 ou plus récente | [Kit LG](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV-Kit-LG.zip), sur un ordinateur | [Installer sur LG](guides/LG.md) |
-| **TV Samsung**, 2019 ou plus récente | [Kit Samsung](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV-Kit-Samsung.zip), sur un ordinateur | [Installer sur Samsung](guides/Samsung.md) |
+| **TV LG**, 2020 ou plus récente | rien d'avance : le guide donne chaque lien | avec [un ordinateur Windows](guides/LG-ordinateur.md), [un Mac](guides/LG-Mac.md) ou [un smartphone Android](guides/LG-smartphone.md) |
+| **TV Samsung**, 2019 ou plus récente | rien d'avance : le guide donne chaque lien | avec [un ordinateur Windows](guides/Samsung-ordinateur.md), [un Mac](guides/Samsung-Mac.md) ou [un smartphone Android](guides/Samsung-smartphone.md) |
 | **Android TV, Google TV, Fire TV** (TV, boîtier ou clé) | rien : tout se fait sur la TV, avec le code **7153068** dans l'application Downloader | [Installer sur Android TV](guides/Android-TV.md) |
 | **Téléphone ou tablette Android** | [CroissantTV.apk](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV.apk), sur le téléphone | [Installer sur téléphone](guides/Telephone-tablette.md) |
 | **Ordinateur Windows** 10 ou 11 | [Kit Windows](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV-Kit-Windows.zip) | [Installer sur Windows](guides/Windows.md) |
 | **Mac**, macOS 14 Sonoma ou plus récent | [CroissantTV-macOS.dmg](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV-macOS.dmg), ou le [Kit Mac](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV-Kit-Mac.zip) | [Installer sur Mac](guides/Mac.md) |
 | **Apple TV** 4K ou HD, tvOS 17 ou plus récent — *prototype : le direct seulement* | [Kit Apple TV](https://github.com/thomasjanet60-spec/CroissantTV-beta/releases/latest/download/CroissantTV-Kit-AppleTV.zip), sur un **Mac avec Xcode** | [Installer sur Apple TV](guides/Apple-TV.md) |
 
-Chaque **kit** est un fichier `.zip` qui contient l'application **et son guide en PDF**, à suivre étape par
-étape (celui de LG contient aussi le logiciel à installer sur l'ordinateur). Les liens donnent toujours la
-dernière version.
+Pour une TV LG ou Samsung, choisis **un seul guide**, celui de l'appareil que tu as sous la main : chacun ne
+parle que de lui. Chaque **kit** est un fichier `.zip` qui contient l'application **et son guide en PDF**.
+Les liens donnent toujours la dernière version.
 
 **iPhone et iPad :** pas encore disponibles (en préparation).
 
@@ -62,6 +62,7 @@ une photo de l'écran aide beaucoup. Les idées et les remarques sont aussi les 
 ## Ce qu'on aimerait que tu essaies
 
 1. **L'installation elle-même**, surtout sur **Samsung** et **LG** : dis-nous à quelle étape tu as hésité.
+   Les guides **avec un smartphone** et **avec un Mac** sont tout neufs : tes retours dessus comptent double.
 2. **Les questions du premier lancement** ([Premiers pas](guides/Premiers-pas.md) ; elles se voient sur une
    nouvelle installation) : une question était-elle floue, un aperçu trompeur, un réglage introuvable
    ensuite ? Avec la télécommande LG, essaie aussi le pointeur.
